@@ -1,0 +1,6 @@
+__pycache__/
+.env*
+.venv/
+replay/
+manual.json
+run.json

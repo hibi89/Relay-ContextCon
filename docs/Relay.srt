@@ -1,0 +1,124 @@
+1
+00:00:00,240 --> 00:00:02,116
+Oh, come on. My chart? Again?
+
+2
+00:00:02,580 --> 00:00:03,603
+Your wish?
+
+3
+00:00:04,170 --> 00:00:06,996
+A PDF. With my chart in it.
+Wild, I know.
+
+4
+00:00:07,880 --> 00:00:09,551
+Your wish is my command.
+
+5
+00:00:10,320 --> 00:00:12,710
+Iris found this one on the last shift.
+
+6
+00:00:13,430 --> 00:00:15,289
+Please don't make me read the manual.
+
+7
+00:00:16,180 --> 00:00:19,096
+Already done. Switch to vector rendering.
+
+8
+00:00:19,270 --> 00:00:20,429
+Oh! There it is.
+
+9
+00:00:21,100 --> 00:00:24,573
+The fix passed our check.
+Iris saved it in Meko.
+
+10
+00:00:25,180 --> 00:00:26,890
+Ugh. Another blank chart.
+
+11
+00:00:27,400 --> 00:00:29,151
+Vector rendering, my dear.
+
+12
+00:00:29,440 --> 00:00:30,597
+Wait, how did you...
+
+13
+00:00:31,120 --> 00:00:35,139
+Noah found the fix Iris saved.
+See that little memory code?
+
+14
+00:00:35,280 --> 00:00:38,380
+Same version. Same fix.
+No extra model call.
+
+15
+00:00:38,460 --> 00:00:39,385
+Show-off.
+
+16
+00:00:40,290 --> 00:00:41,924
+Okay, genius. Do it again.
+
+17
+00:00:42,720 --> 00:00:43,923
+Just a moment.
+
+18
+00:00:44,780 --> 00:00:45,914
+You've upgraded.
+
+19
+00:00:46,160 --> 00:00:47,682
+What? It's one little update.
+
+20
+00:00:48,840 --> 00:00:52,522
+And one rather important difference.
+June will check it first.
+
+21
+00:00:53,170 --> 00:00:54,900
+How many times
+have you tested this?
+
+22
+00:00:55,680 --> 00:00:58,900
+36 synthetic tickets.
+One local model.
+
+23
+00:00:58,980 --> 00:01:04,322
+The median fell from 906
+to 299 milliseconds.
+
+24
+00:01:05,100 --> 00:01:08,907
+Six fixes. 24 repeats.
+Six held for review.
+
+25
+00:01:09,940 --> 00:01:11,541
+Fine. I have one more wish.
+
+26
+00:01:12,350 --> 00:01:13,271
+Go on.
+
+27
+00:01:13,440 --> 00:01:15,219
+Don't tell anyone it was that easy.
+
+28
+00:01:16,520 --> 00:01:17,612
+Tell them what?
+
+29
+00:01:18,050 --> 00:01:18,977
+I like you.
