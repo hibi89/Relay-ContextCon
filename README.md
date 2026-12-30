@@ -2,7 +2,7 @@
 
 **What should the next support shift remember, and when should it stop?** Three agents handle a missing chart. One finds a fix, one reuses it, and one catches an upgrade.
 
-[Watch the 80-second film](https://hibi89.github.io/Relay-ContextCon/) · [Explore the ticket replay](https://hibi89.github.io/Relay-ContextCon/Relay.html) · [Inspect the run](docs/final.json)
+[Watch the 80-second film](https://relay-contextcon-hibi89.godls5898.workers.dev/) · [Explore the ticket replay](https://relay-contextcon-hibi89.godls5898.workers.dev/Relay.html) · [Inspect the run](docs/final.json)
 
 ![Ticket 107 connecting to ticket 101 through Meko](docs/desk1440.jpg)
 
